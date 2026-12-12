@@ -42,7 +42,7 @@ capabilities:
   offline_capable: false
   batch_api: true
 gotchas:
-  - Free video-to-audio previews cover the first 5 seconds and allow 3 generations per day
+  - Free video-to-audio previews cover the first 3 seconds and allow 3 generations per day
   - Paid-plan credits, duration limits, resolution, and concurrency vary by plan and tool
   - Generated dialogue quality depends on clear faces, visible speaking, and limited occlusion
   - The service is hosted; models, account history, and project state are not self-hostable
@@ -55,7 +55,7 @@ alternatives:
   - optimizerai
   - google-flow-music
   - rask-ai
-verified_at: 2026-09-01T00:00:00.000Z
+verified_at: 2026-12-12T00:00:00.000Z
 badges:
   - new
 i18n:
@@ -64,7 +64,7 @@ i18n:
     licensing_notes: >-
       付费套餐允许商业使用并提供无水印导出；免费输出用于预览和测试。用户仍需为上传素材、克隆声音和公开发布的成品取得必要权利与同意，客户交付、变现或游戏发布前应复核最新条款。
     gotchas:
-      - 免费 Video-to-Audio 预览只处理前 5 秒，每天可生成 3 次
+      - 免费 Video-to-Audio 预览只处理前 3 秒，每天可生成 3 次
       - 额度、时长、分辨率和并发限制会随套餐及工具变化
       - 生成对白的质量依赖清晰人脸、明显说话动作和较少遮挡
       - 服务完全托管，模型、账号历史和项目状态不能自托管
